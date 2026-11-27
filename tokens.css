@@ -1,0 +1,56 @@
+/* Cognivault design tokens — Intelligence That Stays Yours. */
+:root {
+  /* Brand palette */
+  --cv-navy: #101827;
+  --cv-surface-dark: #172235;
+  --cv-offwhite: #F5F7FB;
+  --cv-accent: #8BAFFF;
+  --cv-accent-2: #72D6C2;
+  --cv-ink: #182338;
+  --cv-muted: #8290A5;
+
+  /* Light-theme derived tones (for contrast on light backgrounds) */
+  --cv-accent-strong: #3D63D1;   /* links/text accents on light */
+  --cv-muted-strong: #5B6980;    /* muted text on light, passes AA */
+  --cv-teal-strong: #2A9C88;     /* teal text on light */
+
+  /* Typography */
+  --cv-font: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+  --cv-font-mono: "JetBrains Mono", "SF Mono", Consolas, monospace;
+
+  /* Shape & motion */
+  --cv-radius-sm: 8px;
+  --cv-radius: 12px;
+  --cv-radius-lg: 18px;
+  --cv-ease: cubic-bezier(.2,.7,.2,1);
+}
+
+/* Dark theme (default) */
+:root, [data-theme="dark"] {
+  --bg: var(--cv-navy);
+  --surface: var(--cv-surface-dark);
+  --surface-2: #1D2B44;
+  --border: rgba(139,175,255,.16);
+  --text: var(--cv-offwhite);
+  --text-muted: var(--cv-muted);
+  --accent: var(--cv-accent);
+  --accent-text: var(--cv-accent);
+  --accent-2: var(--cv-accent-2);
+  --on-accent: var(--cv-navy);
+  --shadow: 0 8px 28px rgba(0,0,0,.35);
+}
+
+/* Light theme */
+[data-theme="light"] {
+  --bg: var(--cv-offwhite);
+  --surface: #FFFFFF;
+  --surface-2: #EDF1F8;
+  --border: rgba(24,35,56,.12);
+  --text: var(--cv-ink);
+  --text-muted: var(--cv-muted-strong);
+  --accent: var(--cv-accent);
+  --accent-text: var(--cv-accent-strong);
+  --accent-2: var(--cv-accent-2);
+  --on-accent: var(--cv-navy);
+  --shadow: 0 8px 28px rgba(16,24,39,.08);
+}

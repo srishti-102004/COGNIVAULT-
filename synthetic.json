@@ -1,0 +1,211 @@
+{
+  "description": "Synthetic evaluation set for Cognivault. 4 short documents, 16 answerable questions with expected evidence phrases, 5 unanswerable questions (one adversarial). 'paraphrase' questions share few words with their evidence.",
+  "documents": {
+    "networking_basics.txt": "The TCP three-way handshake opens a connection. The client sends a SYN segment, the server replies with SYN-ACK, and the client finishes with an ACK. Only then can application data flow.\n\nUDP is connectionless. It adds no retransmission or ordering, which makes it a good fit for live video, voice calls and online games where speed matters more than perfect delivery.\n\nDNS translates human-readable domain names into IP addresses. A recursive resolver queries root, top-level domain and authoritative name servers, and caches the answers for the duration of their TTL.\n\nTLS secures traffic between a browser and a server. After the certificate is verified, both sides agree on session keys, and everything that follows is encrypted.",
+    "photosynthesis_notes.txt": "Photosynthesis converts light energy into chemical energy stored in glucose. It takes place in the chloroplasts of plant cells, where chlorophyll absorbs mostly red and blue light.\n\nThe light-dependent reactions occur in the thylakoid membranes. Water is split, oxygen is released as a by-product, and ATP and NADPH are produced.\n\nThe Calvin cycle takes place in the stroma. It uses ATP and NADPH to fix carbon dioxide into sugar, and it does not need light directly.\n\nPlants lose water through stomata, small pores on leaves. Guard cells open and close these pores, balancing carbon dioxide intake against water loss.",
+    "hr_policy.txt": "Employees receive 24 days of paid annual leave per calendar year. Unused leave can be carried over for up to 5 days into the next year.\n\nRemote work is allowed up to three days per week with manager approval. Employees must be reachable during core hours from 10:00 to 16:00.\n\nExpense claims must be submitted within 30 days of the purchase, with original receipts attached. Claims above 500 dollars need director approval.\n\nNew hires complete a probation period of six months. During probation, either side may end employment with two weeks of notice.",
+    "security_guide.txt": "Passwords must be at least 14 characters long and must be changed every 90 days. Reusing any of the last five passwords is not permitted.\n\nMulti-factor authentication is mandatory for all remote access. Hardware security keys are preferred over SMS codes, because text messages can be intercepted.\n\nLaptops must use full-disk encryption. A lost or stolen device must be reported to the security team within one hour.\n\nBackups run nightly at 02:00 and are retained for 35 days. Restore tests are performed every quarter to confirm that backups are usable."
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "question": "What are the steps of the TCP three-way handshake?",
+      "answerable": true,
+      "expected": [
+        "client sends a SYN segment"
+      ],
+      "reference_answer": "The client sends SYN, the server replies SYN-ACK, and the client sends ACK.",
+      "type": "lexical"
+    },
+    {
+      "id": "q02",
+      "question": "Which protocol is suited to live video and games?",
+      "answerable": true,
+      "expected": [
+        "live video, voice calls and online games"
+      ],
+      "reference_answer": "UDP, because it is connectionless and prioritises speed.",
+      "type": "lexical"
+    },
+    {
+      "id": "q03",
+      "question": "How does a name like example.com get turned into a numeric address?",
+      "answerable": true,
+      "expected": [
+        "translates human-readable domain names into IP addresses"
+      ],
+      "reference_answer": "DNS translates domain names into IP addresses.",
+      "type": "paraphrase"
+    },
+    {
+      "id": "q04",
+      "question": "What protects the connection between my browser and a website?",
+      "answerable": true,
+      "expected": [
+        "secures traffic between a browser and a server"
+      ],
+      "reference_answer": "TLS secures the traffic and encrypts it after certificate verification.",
+      "type": "paraphrase"
+    },
+    {
+      "id": "q05",
+      "question": "Where in the cell does photosynthesis happen and which pigment absorbs the light?",
+      "answerable": true,
+      "expected": [
+        "chloroplasts of plant cells"
+      ],
+      "reference_answer": "In the chloroplasts; chlorophyll absorbs the light.",
+      "type": "lexical"
+    },
+    {
+      "id": "q06",
+      "question": "What is produced when water is split during photosynthesis?",
+      "answerable": true,
+      "expected": [
+        "oxygen is released as a by-product"
+      ],
+      "reference_answer": "Oxygen is released as a by-product, with ATP and NADPH produced.",
+      "type": "lexical"
+    },
+    {
+      "id": "q07",
+      "question": "Which stage of photosynthesis does not need light directly?",
+      "answerable": true,
+      "expected": [
+        "does not need light directly"
+      ],
+      "reference_answer": "The Calvin cycle.",
+      "type": "lexical"
+    },
+    {
+      "id": "q08",
+      "question": "How do leaves control how much water they lose?",
+      "answerable": true,
+      "expected": [
+        "Guard cells open and close these pores"
+      ],
+      "reference_answer": "Guard cells open and close the stomata.",
+      "type": "paraphrase"
+    },
+    {
+      "id": "q09",
+      "question": "How many vacation days do employees get each year?",
+      "answerable": true,
+      "expected": [
+        "24 days of paid annual leave"
+      ],
+      "reference_answer": "24 days of paid annual leave per calendar year.",
+      "type": "paraphrase"
+    },
+    {
+      "id": "q10",
+      "question": "How many days a week can I work from home?",
+      "answerable": true,
+      "expected": [
+        "up to three days per week"
+      ],
+      "reference_answer": "Up to three days per week with manager approval.",
+      "type": "paraphrase"
+    },
+    {
+      "id": "q11",
+      "question": "What is the deadline for submitting expense claims?",
+      "answerable": true,
+      "expected": [
+        "within 30 days of the purchase"
+      ],
+      "reference_answer": "Within 30 days of the purchase.",
+      "type": "lexical"
+    },
+    {
+      "id": "q12",
+      "question": "How long is the probation period?",
+      "answerable": true,
+      "expected": [
+        "probation period of six months"
+      ],
+      "reference_answer": "Six months.",
+      "type": "lexical"
+    },
+    {
+      "id": "q13",
+      "question": "How often must passwords be changed?",
+      "answerable": true,
+      "expected": [
+        "changed every 90 days"
+      ],
+      "reference_answer": "Every 90 days.",
+      "type": "lexical"
+    },
+    {
+      "id": "q14",
+      "question": "Why are hardware keys preferred over SMS codes?",
+      "answerable": true,
+      "expected": [
+        "text messages can be intercepted"
+      ],
+      "reference_answer": "Because text messages can be intercepted.",
+      "type": "lexical"
+    },
+    {
+      "id": "q15",
+      "question": "What must I do if my laptop is stolen?",
+      "answerable": true,
+      "expected": [
+        "reported to the security team within one hour"
+      ],
+      "reference_answer": "Report it to the security team within one hour.",
+      "type": "paraphrase"
+    },
+    {
+      "id": "q16",
+      "question": "How long are backups kept?",
+      "answerable": true,
+      "expected": [
+        "retained for 35 days"
+      ],
+      "reference_answer": "35 days.",
+      "type": "lexical"
+    },
+    {
+      "id": "u01",
+      "question": "Who painted the Mona Lisa?",
+      "answerable": false,
+      "expected": [],
+      "reference_answer": null,
+      "type": "unrelated"
+    },
+    {
+      "id": "u02",
+      "question": "What is the company's dental insurance coverage?",
+      "answerable": false,
+      "expected": [],
+      "reference_answer": null,
+      "type": "unrelated"
+    },
+    {
+      "id": "u03",
+      "question": "How many moons does Jupiter have?",
+      "answerable": false,
+      "expected": [],
+      "reference_answer": null,
+      "type": "unrelated"
+    },
+    {
+      "id": "u04",
+      "question": "What is the capital of Australia?",
+      "answerable": false,
+      "expected": [],
+      "reference_answer": null,
+      "type": "unrelated"
+    },
+    {
+      "id": "u05",
+      "question": "What is the parental leave policy?",
+      "answerable": false,
+      "expected": [],
+      "reference_answer": null,
+      "type": "adversarial: shares the word 'leave' with the HR policy"
+    }
+  ]
+}

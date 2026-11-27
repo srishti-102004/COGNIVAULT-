@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cognivault Brand Kit</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root, [data-theme="dark"] {
+  --bg:#101827; --surface:#172235; --surface-2:#1D2B44; --border:rgba(139,175,255,.16);
+  --text:#F5F7FB; --text-muted:#8290A5; --accent:#8BAFFF; --accent-text:#8BAFFF; --accent-2:#72D6C2; --on-accent:#101827;
+  --shadow:0 8px 28px rgba(0,0,0,.35);
+}
+[data-theme="light"] {
+  --bg:#F5F7FB; --surface:#FFFFFF; --surface-2:#EDF1F8; --border:rgba(24,35,56,.12);
+  --text:#182338; --text-muted:#5B6980; --accent:#8BAFFF; --accent-text:#3D63D1; --accent-2:#72D6C2; --on-accent:#101827;
+  --shadow:0 8px 28px rgba(16,24,39,.08);
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,"Segoe UI",system-ui,sans-serif;line-height:1.55;transition:background .25s,color .25s}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px 80px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:-.3px}
+.brand b{color:var(--accent-text);font-weight:600}
+.brand svg{width:30px;height:30px}
+.toggle{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+.hero{padding:72px 0 56px;text-align:center}
+.hero svg.big{width:96px;height:96px;margin-bottom:24px}
+h1{font-size:clamp(36px,7vw,60px);letter-spacing:-1.5px;line-height:1.05;font-weight:650}
+h1 span{color:var(--accent-text)}
+.tag{margin-top:14px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--text-muted)}
+.sub{margin-top:10px;color:var(--text-muted);font-size:18px}
+h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);font-weight:600;margin:48px 0 16px}
+.grid{display:grid;gap:14px}
+.sw{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.chip{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.chip i{display:block;height:72px}
+.chip div{padding:10px 12px;font-size:12px;color:var(--text-muted)}
+.chip div strong{display:block;color:var(--text);font-size:13px;font-weight:600}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:28px;box-shadow:var(--shadow)}
+.sizes{display:flex;align-items:flex-end;gap:28px;flex-wrap:wrap}
+.sizes svg{display:block}
+.btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.p{background:var(--accent);color:var(--on-accent)}
+.s{background:transparent;color:var(--text);border:1px solid var(--border)}
+.t{background:var(--accent-2);color:var(--on-accent)}
+.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.tile{border-radius:18px;padding:32px;display:flex;align-items:center;justify-content:center}
+.tile img{width:100%;max-width:280px}
+.dk{background:#101827}.lt{background:#F5F7FB;border:1px solid rgba(24,35,56,.12)}
+.icons{display:flex;gap:20px;align-items:center}
+.icons img{border-radius:22%}
+code{font-family:"JetBrains Mono",Consolas,monospace;font-size:13px;color:var(--accent-text)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 64 64" fill="none">
+    <g style="--o:var(--outline,#8BAFFF);--r:var(--ring,#8BAFFF)">
+      <path d="M20 6H40L58 24V44a14 14 0 0 1-14 14H20A14 14 0 0 1 6 44V20A14 14 0 0 1 20 6Z" stroke="var(--outline,#8BAFFF)" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M40 6V18a6 6 0 0 0 6 6H58" stroke="var(--outline,#8BAFFF)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="30" cy="36" r="12" stroke="var(--ring,#8BAFFF)" stroke-width="2.5"/>
+      <circle cx="30" cy="24" r="2.4" fill="var(--ring,#8BAFFF)"/><circle cx="18" cy="36" r="2.4" fill="var(--ring,#8BAFFF)"/>
+      <circle cx="42" cy="36" r="2.4" fill="var(--ring,#8BAFFF)"/><circle cx="30" cy="48" r="2.4" fill="var(--ring,#8BAFFF)"/>
+      <circle cx="30" cy="36" r="6" fill="#72D6C2"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="wrap">
+  <header>
+    <div class="brand"><svg class="m"><use href="#mark"/></svg><span>Cogni<b>vault</b></span></div>
+    <button class="toggle" id="t">Switch to light</button>
+  </header>
+
+  <section class="hero">
+    <svg class="big m"><use href="#mark"/></svg>
+    <h1>Intelligence<br><span>That Stays Yours.</span></h1>
+    <p class="sub">Your documents. Your knowledge. Your AI.</p>
+    <p class="tag">Private &middot; Offline-first &middot; Document intelligence</p>
+  </section>
+
+  <h2>Logo lockups</h2>
+  <div class="grid two">
+    <div class="tile dk"><img src="logo-lockup-dark.svg" alt="Cognivault on dark"></div>
+    <div class="tile lt"><img src="logo-lockup-light.svg" alt="Cognivault on light"></div>
+  </div>
+
+  <h2>Small-size legibility &amp; app icon</h2>
+  <div class="card">
+    <div class="sizes">
+      <svg width="96" height="96"><use href="#mark"/></svg>
+      <svg width="48" height="48"><use href="#mark"/></svg>
+      <svg width="32" height="32"><use href="#mark"/></svg>
+      <svg width="20" height="20"><use href="#mark"/></svg>
+      <svg width="16" height="16"><use href="#mark"/></svg>
+      <div class="icons"><img src="favicon.svg" width="64" height="64" alt=""><img src="favicon.svg" width="32" height="32" alt=""><img src="favicon.svg" width="16" height="16" alt=""></div>
+    </div>
+  </div>
+
+  <h2>Palette</h2>
+  <div class="grid sw">
+    <div class="chip"><i style="background:#101827"></i><div><strong>Midnight Navy</strong>#101827</div></div>
+    <div class="chip"><i style="background:#172235"></i><div><strong>Dark Surface</strong>#172235</div></div>
+    <div class="chip"><i style="background:#F5F7FB"></i><div><strong>Off-white</strong>#F5F7FB</div></div>
+    <div class="chip"><i style="background:#8BAFFF"></i><div><strong>Primary Accent</strong>#8BAFFF</div></div>
+    <div class="chip"><i style="background:#72D6C2"></i><div><strong>Secondary Accent</strong>#72D6C2</div></div>
+    <div class="chip"><i style="background:#182338"></i><div><strong>Ink</strong>#182338</div></div>
+    <div class="chip"><i style="background:#8290A5"></i><div><strong>Muted</strong>#8290A5</div></div>
+    <div class="chip"><i style="background:#3D63D1"></i><div><strong>Accent (light text)</strong>#3D63D1</div></div>
+  </div>
+
+  <h2>Components</h2>
+  <div class="card">
+    <div class="btns">
+      <button class="btn p">Ask your vault</button>
+      <button class="btn t">Add documents</button>
+      <button class="btn s">Settings</button>
+      <code>tokens.css</code>
+    </div>
+  </div>
+</div>
+
+<script>
+const r=document.documentElement,b=document.getElementById('t');
+function apply(t){r.dataset.theme=t;b.textContent=t==='dark'?'Switch to light':'Switch to dark';
+  document.querySelectorAll('svg.m,svg[width]').forEach(s=>{
+    s.style.setProperty('--outline',t==='dark'?'#8BAFFF':'#101827');
+    s.style.setProperty('--ring',t==='dark'?'#8BAFFF':'#3D63D1');
+  });}
+b.onclick=()=>apply(r.dataset.theme==='dark'?'light':'dark');
+apply('dark');
+</script>
+</body>
+</html>
